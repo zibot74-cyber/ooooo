@@ -1,2 +1,0 @@
-# ooooo
-skill-anthrobick-wepsite
